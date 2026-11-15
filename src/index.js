@@ -3,6 +3,7 @@
  */
 import './marker';
 import './infotip';
+import './pulse';
 import './typography';
 import './counter';
 import './gradient-text';

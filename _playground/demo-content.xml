@@ -152,6 +152,10 @@
 <p>Style specific words or phrases without modifying the whole block: combine <span class="has-typography-format has-large-font-size" style="font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">bold uppercase tracking</span>, elegant <span class="has-typography-format" style="font-style: italic; font-weight: 300;">light italic styling</span>, or <span class="has-typography-format" style="letter-spacing: 0.15em; font-weight: 600;">spaced accents</span>.</p>
 <!-- /wp:paragraph -->
 
+<!-- wp:paragraph -->
+<p>Draw instant attention with an animated <strong><tatva-pulse position="left" color="#10b981" class="has-pulse-format">Live Signal</tatva-pulse></strong> pulse effect.</p>
+<!-- /wp:paragraph -->
+
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->

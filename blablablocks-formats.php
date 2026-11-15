@@ -44,6 +44,9 @@ function blablablocks_formats_register_assets()
 	$text_animation_file  = plugin_dir_path(__FILE__) . 'build/text-animation.asset.php';
 	$text_animation_asset = file_exists($text_animation_file) ? include $text_animation_file : ['dependencies' => [], 'version' => $version];
 
+	$pulse_file    = plugin_dir_path(__FILE__) . 'build/pulse.asset.php';
+	$pulse_asset   = file_exists($pulse_file) ? include $pulse_file : ['dependencies' => [], 'version' => $version];
+
 	// Register Marker format web component script
 	wp_register_script(
 		'blablablocks-marker-format-asset',
@@ -77,6 +80,15 @@ function blablablocks_formats_register_assets()
 		plugins_url('build/text-animation.js', __FILE__),
 		$text_animation_asset['dependencies'],
 		$text_animation_asset['version'],
+		true
+	);
+
+	// Register pulse format web component script
+	wp_register_script(
+		'blablablocks-pulse-format-asset',
+		plugins_url('build/pulse.js', __FILE__),
+		$pulse_asset['dependencies'],
+		$pulse_asset['version'],
 		true
 	);
 
@@ -212,6 +224,7 @@ function blablablocks_formats_enqueue_assets()
 		wp_enqueue_script('blablablocks-infotip-format-asset');
 		wp_enqueue_script('blablablocks-counter-format-asset');
 		wp_enqueue_script('blablablocks-text-animation-format-asset');
+		wp_enqueue_script('blablablocks-pulse-format-asset');
 		wp_enqueue_script('blablablocks-formats');
 		wp_enqueue_style('blablablocks-formats-editor');
 		wp_enqueue_style('blablablocks-formats-styles');
@@ -224,9 +237,10 @@ function blablablocks_formats_enqueue_assets()
 	$needs_counter        = blablablocks_has_format('has-number-counter-format');
 	$needs_color_token    = blablablocks_has_format('has-color-token-format');
 	$needs_text_animation = blablablocks_has_format('has-text-animation-format');
+	$needs_pulse          = blablablocks_has_format('has-pulse-format');
 
 	// If no format is present, do nothing.
-	if (! $needs_marker && ! $needs_infotip && ! $needs_typography && ! $needs_gradient_text && ! $needs_counter && ! $needs_color_token && ! $needs_text_animation) {
+	if (! $needs_marker && ! $needs_infotip && ! $needs_typography && ! $needs_gradient_text && ! $needs_counter && ! $needs_color_token && ! $needs_text_animation && ! $needs_pulse) {
 		return;
 	}
 
@@ -247,6 +261,10 @@ function blablablocks_formats_enqueue_assets()
 
 	if ($needs_text_animation) {
 		wp_enqueue_script('blablablocks-text-animation-format-asset');
+	}
+
+	if ($needs_pulse) {
+		wp_enqueue_script('blablablocks-pulse-format-asset');
 	}
 }
 add_action('enqueue_block_assets', 'blablablocks_formats_enqueue_assets');

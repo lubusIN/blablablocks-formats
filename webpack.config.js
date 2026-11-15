@@ -12,5 +12,6 @@ module.exports = {
 			process.cwd(),
 			'src/text-animation/web-component.js'
 		),
+		pulse: path.resolve( process.cwd(), 'src/pulse/web-component.js' ),
 	},
 };
