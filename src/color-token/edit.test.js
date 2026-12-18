@@ -22,13 +22,7 @@ jest.mock(
 	{ virtual: true }
 );
 
-jest.mock(
-	'@wordpress/icons',
-	() => ( {
-		brush: 'brush-icon',
-	} ),
-	{ virtual: true }
-);
+jest.mock( './icon', () => () => <span id="color-token-icon" /> );
 
 jest.mock(
 	'@wordpress/rich-text',

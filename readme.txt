@@ -4,7 +4,7 @@ Tags:              rich text format, gutenberg, highlight, tooltip, text effects
 Requires at least: 6.6
 Tested up to:      7.2
 Requires PHP:      7.4
-Stable tag:        1.3.0
+Stable tag:        1.4.0
 License:           MIT
 License URI:       https://www.gnu.org/licenses/MIT
 
@@ -19,7 +19,7 @@ With BlaBlaBlocks Formats, you can add animated markers, interactive tooltips, i
 
 ### Key Features
 
-* **Interactive text formats** - Add **InfoTips**, **markers**, **typography controls**, and **clear formatting** directly from the block toolbar.
+* **Interactive text formats** - Add **InfoTips**, **markers**, **pulse dots**, **gradient text**, **number counters**, **color tokens**, **text animation**, **badges**, **link attributes**, **typography controls**, and **clear formatting** directly from the block toolbar.
 * **Live customization** - Change color, animation, and behavior in real time.
 * **Lightweight & optimized** - Assets load only when formats are used.
 * **Native Gutenberg integration** - Seamlessly fits the WordPress Block Editor.
@@ -42,7 +42,7 @@ Highlight key phrases, provide helpful InfoTips, adjust inline typography, or qu
 
 Formats are rendered on both editor and frontend views with minimal code overhead.
 
-## # Use Cases
+### Use Cases
 
 * Add **InfoTips** to glossary terms or product details.
 * Highlight **important phrases** in tutorials or documentation.
@@ -57,17 +57,44 @@ Underline or highlight text segments with customizable color and animation.
 #### 2. InfoTip
 Attach informative tooltips to any text selection perfect for definitions, links, or extra context.
 
-#### 3. Typography
+#### 3. Pulse
+Add an animated pulse dot effect to text with customizable position, color, size, gap, and animation speed.
+
+#### 4. Gradient Text
+Apply linear or radial multi-stop color gradients with optional smooth animation to selected text.
+
+#### 5. Typography
 Apply inline typography styles such as font family, font size, appearance, letter spacing, and letter case.
 
-#### 4. Clear formatting
+#### 6. Color Token
+Format color codes (hex, RGB, HSL, named colors) as live inline color tokens.
+
+#### 7. Counter
+Animate numbers on scroll with customizable durations and styles.
+
+#### 8. Text Animation
+Apply animated text effects such as typing, fly-in, and letter-fade with customizable speed, looping, and word cycles.
+
+#### 9. Badge
+Style inline text as customizable badges with subtle, solid, or outline variants, custom colors, border radii, alignments, and sizes.
+
+#### 10. Link Attributes
+Add custom HTML attributes (such as `data-*`, `title`, or `download`) to inline links directly from the link toolbar.
+
+#### 11. Clear formatting
 Remove applied inline formatting from selected text with a single toolbar action.
 
 ### Customization Options
 
 * Marker color & animation style
 * Tooltip position, size, and behavior
+* Pulse position, color, size, gap, and duration
+* Gradient type, color stops, angle, and animation
 * Typography presets and inline text styling
+* Counter duration, easing, and formatting
+* Text animation effect, speed, looping, and word cycles
+* Badge variant, color, border radius, alignment, and size
+* Custom HTML attributes on inline links
 * Backend-only or frontend-visible options
 * Per-format settings saved automatically
 
@@ -130,6 +157,15 @@ Yes, the formats are fully compatible with block themes and the Site Editor.
 Yes! BlaBlaBlocks Formats is MIT-licensed and open for contributions.
 
 == Changelog ==
+
+= 1.4.0 =
+* Add Text Animation format with customizable effects and settings.
+* Add Pulse inline text format.
+* Add Badge inline text format with variants, colors, radii, alignments, and sizes.
+* Add Link Attributes format to manage custom HTML attributes on inline links.
+* Add animation support to Gradient Text format.
+* Support synced pattern overrides, reusable blocks, and custom elements in KSES.
+* Fix words attribute cleanup when split result is empty.
 
 = 1.3.0 =
 * Add Gradient Text format with linear and radial gradient support.
