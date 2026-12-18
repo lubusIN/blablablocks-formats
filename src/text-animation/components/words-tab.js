@@ -10,7 +10,8 @@ import {
 } from '@wordpress/components';
 
 /**
- * Converts a words attribute value (JSON string or comma-separated) into comma-separated display text.
+ * Converts a words attribute value (JSON string or comma-separated) into display text.
+ * Preserves JSON array notation when any entry contains a comma so commas are not ambiguous.
  *
  * @param {string|undefined} val - Attribute value.
  * @return {string} Friendly display value.
@@ -22,7 +23,10 @@ const getDisplayWords = ( val ) => {
 	try {
 		const parsed = JSON.parse( val );
 		if ( Array.isArray( parsed ) ) {
-			return parsed.join( ', ' );
+			const hasComma = parsed.some( ( item ) =>
+				String( item ).includes( ',' )
+			);
+			return hasComma ? val : parsed.join( ', ' );
 		}
 	} catch ( e ) {}
 	return val;
@@ -78,16 +82,9 @@ function WordsTab( { activeAttributes, removeAttributes, updateAttributes } ) {
 
 	const handleWordsChange = ( newValue ) => {
 		setWordsInput( newValue );
-		if ( newValue && newValue.trim() ) {
-			const split = newValue
-				.split( ',' )
-				.map( ( s ) => s.trim() )
-				.filter( Boolean );
-			if ( split.length > 0 ) {
-				updateAttributes( { words: JSON.stringify( split ) } );
-			} else {
-				removeAttributes( [ 'words' ] );
-			}
+		const parsed = parseWords( newValue );
+		if ( parsed.length > 0 ) {
+			updateAttributes( { words: JSON.stringify( parsed ) } );
 		} else {
 			removeAttributes( [ 'words' ] );
 		}
