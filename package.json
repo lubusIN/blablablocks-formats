@@ -1,6 +1,6 @@
 {
 	"name": "blablablocks-formats",
-	"version": "1.2.0",
+	"version": "1.3.0",
 	"description": "Rich Text formats from BlaBlaBlocks",
 	"author": "Lubus",
 	"license": "MIT",
@@ -15,6 +15,10 @@
 		"format": "wp-scripts format",
 		"lint:css": "wp-scripts lint-style",
 		"lint:js": "wp-scripts lint-js",
+		"test:unit": "wp-scripts test-unit-js",
+		"test:e2e": "wp-scripts test-playwright",
+		"test:php": "composer test:php",
+		"phpstan": "composer phpstan",
 		"packages-update": "wp-scripts packages-update",
 		"plugin-zip": "wp-scripts plugin-zip",
 		"start": "wp-scripts start --blocks-manifest",
@@ -32,6 +36,7 @@
 	},
 	"dependencies": {
 		"@floating-ui/dom": "^1.8.0",
-		"@lubusin/tatva": "^1.3.1"
+		"@lubusin/tatva": "^1.5.0",
+		"tinycolor2": "^1.6.0"
 	}
 }

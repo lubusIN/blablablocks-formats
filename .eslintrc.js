@@ -35,4 +35,18 @@ module.exports = {
 		'*.config.js',
 		'*.webpack.js',
 	],
+	overrides: [
+		{
+			files: [ '**/*.test.js', '**/__tests__/**/*.js' ],
+			env: {
+				jest: true,
+			},
+		},
+		{
+			files: [ 'tests/e2e/**/*.js', '**/*.spec.js' ],
+			env: {
+				node: true,
+			},
+		},
+	],
 };

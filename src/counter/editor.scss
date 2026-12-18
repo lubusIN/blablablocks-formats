@@ -1,0 +1,20 @@
+.block-editor-format-toolbar__blablablocks-number-counter-popover {
+
+	.components-popover__content {
+		padding: 16px;
+		width: 320px;
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+
+		> * {
+			margin-bottom: 0;
+		}
+	}
+
+	.reset-button {
+		align-self: flex-end;
+		margin-top: 0;
+	}
+}
+
