@@ -152,8 +152,77 @@
 <p>Style specific words or phrases without modifying the whole block: combine <span class="has-typography-format has-large-font-size" style="font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">bold uppercase tracking</span>, elegant <span class="has-typography-format" style="font-style: italic; font-weight: 300;">light italic styling</span>, or <span class="has-typography-format" style="letter-spacing: 0.15em; font-weight: 600;">spaced accents</span>.</p>
 <!-- /wp:paragraph -->
 
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">✨ Text Animation</h2>
+<!-- /wp:heading -->
+
 <!-- wp:paragraph -->
-<p>Draw instant attention with an animated <strong><tatva-pulse position="left" color="#10b981" class="has-pulse-format">Live Signal</tatva-pulse></strong> pulse effect.</p>
+<p>Bring headlines and key phrases to life with dynamic inline animations and cycling words:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li><strong>Typing effect:</strong> Build <tatva-text-animation type="typing" words="fast, expressive, dynamic" speed="100" repeat="true" class="has-text-animation-format">fast</tatva-text-animation> WordPress experiences.</li>
+<li><strong>Fly In effect:</strong> Introduce ideas with smooth <strong><tatva-text-animation type="flyin" speed="100" repeat="true" class="has-text-animation-format">motion</tatva-text-animation></strong>.</li>
+<li><strong>Fade effect:</strong> Reveal words with a subtle <tatva-text-animation type="fade" speed="125" repeat="true" class="has-text-animation-format">letter fade</tatva-text-animation> transition.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">🟢 Pulse</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Draw instant attention to live statuses, alerts, or featured labels with customizable pulse indicators:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li><strong>Left position:</strong> <strong><tatva-pulse position="left" color="#10b981" class="has-pulse-format">Live Signal</tatva-pulse></strong></li>
+<li><strong>Right position:</strong> <strong><tatva-pulse position="right" color="#3b82f6" animation-duration="1.5s" class="has-pulse-format">Active Sync</tatva-pulse></strong></li>
+<li><strong>Superscript:</strong> New Release <tatva-pulse position="superscript" color="#ef4444" size="0.5rem" class="has-pulse-format">Beta</tatva-pulse></li>
+<li><strong>Background:</strong> <tatva-pulse position="background" color="#8b5cf6" class="has-pulse-format">Spotlight</tatva-pulse></li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">🏷️ Inline Badges</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Highlight statuses, version tags, and labels inline with customizable styles, colors, radii, alignments, and sizes:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li><strong>Variants:</strong> <span class="has-badge is-style-subtle is-radius-rounded is-aligned-inline is-size-medium" style="--badge-color: #3b82f6;">Subtle</span> <span class="has-badge is-style-solid is-radius-rounded is-aligned-inline is-size-medium" style="--badge-color: #22c55e;">Solid</span> <span class="has-badge is-style-outline is-radius-rounded is-aligned-inline is-size-medium" style="--badge-color: #f97316;">Outline</span></li>
+<li><strong>Shapes:</strong> <span class="has-badge is-style-subtle is-radius-pill is-aligned-inline is-size-medium" style="--badge-color: #a855f7;">Pill Badge</span> <span class="has-badge is-style-subtle is-radius-square is-aligned-inline is-size-medium" style="--badge-color: #6b7280;">Square Badge</span></li>
+<li><strong>Sizes &amp; Alignment:</strong> <span class="has-badge is-style-solid is-radius-pill is-aligned-inline is-size-extra-small" style="--badge-color: #ef4444;">XS</span> <span class="has-badge is-style-solid is-radius-pill is-aligned-inline is-size-small" style="--badge-color: #3b82f6;">Small</span> <span class="has-badge is-style-solid is-radius-pill is-aligned-inline is-size-large" style="--badge-color: #22c55e;">Large</span> Feature<span class="has-badge is-style-subtle is-radius-pill is-aligned-superscript is-size-extra-small" style="--badge-color: #a855f7;">NEW</span></li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">🔗 Link Attributes</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Attach custom HTML attributes like <code>data-*</code>, <code>title</code>, or <code>download</code> directly to inline links from the link toolbar. Inspect <a href="https://lubus.in" title="Visit LUBUS" data-source="demo-showcase" data-track="cta">this example link</a> in the editor or page source to see custom attributes in action.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:separator -->

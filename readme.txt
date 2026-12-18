@@ -19,7 +19,7 @@ With BlaBlaBlocks Formats, you can add animated markers, interactive tooltips, i
 
 ### Key Features
 
-* **Interactive text formats** - Add **InfoTips**, **markers**, **pulse dots**, **gradient text**, **number counters**, **color tokens**, **text animation**, **typography controls**, and **clear formatting** directly from the block toolbar.
+* **Interactive text formats** - Add **InfoTips**, **markers**, **pulse dots**, **gradient text**, **number counters**, **color tokens**, **text animation**, **badges**, **link attributes**, **typography controls**, and **clear formatting** directly from the block toolbar.
 * **Live customization** - Change color, animation, and behavior in real time.
 * **Lightweight & optimized** - Assets load only when formats are used.
 * **Native Gutenberg integration** - Seamlessly fits the WordPress Block Editor.
@@ -42,7 +42,7 @@ Highlight key phrases, provide helpful InfoTips, adjust inline typography, or qu
 
 Formats are rendered on both editor and frontend views with minimal code overhead.
 
-## # Use Cases
+### Use Cases
 
 * Add **InfoTips** to glossary terms or product details.
 * Highlight **important phrases** in tutorials or documentation.
@@ -75,7 +75,13 @@ Animate numbers on scroll with customizable durations and styles.
 #### 8. Text Animation
 Apply animated text effects such as typing, fly-in, and letter-fade with customizable speed, looping, and word cycles.
 
-#### 9. Clear formatting
+#### 9. Badge
+Style inline text as customizable badges with subtle, solid, or outline variants, custom colors, border radii, alignments, and sizes.
+
+#### 10. Link Attributes
+Add custom HTML attributes (such as `data-*`, `title`, or `download`) to inline links directly from the link toolbar.
+
+#### 11. Clear formatting
 Remove applied inline formatting from selected text with a single toolbar action.
 
 ### Customization Options
@@ -87,6 +93,8 @@ Remove applied inline formatting from selected text with a single toolbar action
 * Typography presets and inline text styling
 * Counter duration, easing, and formatting
 * Text animation effect, speed, looping, and word cycles
+* Badge variant, color, border radius, alignment, and size
+* Custom HTML attributes on inline links
 * Backend-only or frontend-visible options
 * Per-format settings saved automatically
 
@@ -153,6 +161,8 @@ Yes! BlaBlaBlocks Formats is MIT-licensed and open for contributions.
 = 1.4.0 =
 * Add Text Animation format with customizable effects and settings.
 * Add Pulse inline text format.
+* Add Badge inline text format with variants, colors, radii, alignments, and sizes.
+* Add Link Attributes format to manage custom HTML attributes on inline links.
 * Add animation support to Gradient Text format.
 * Support synced pattern overrides, reusable blocks, and custom elements in KSES.
 * Fix words attribute cleanup when split result is empty.

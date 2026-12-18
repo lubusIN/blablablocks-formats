@@ -10,110 +10,75 @@ A collection of rich text formats for the WordPress block editor.
 
 ## Requirements
 
--   WordPress 6.6+
--   Modern browser with JavaScript enabled
--   Floating UI library (included)
+- WordPress 6.6+
+- PHP 7.4+
+- Modern browser with JavaScript enabled
 
 ## Installation
 
 ### Automatic
 
-1. Go to Plugins → Add New in your WordPress dashboard.
-2. Search for BlaBlaBlocks Formats.
-3. Click Install Now and then Activate.
+1. Go to **Plugins → Add New** in your WordPress dashboard.
+2. Search for **BlaBlaBlocks Formats**.
+3. Click **Install Now**, then **Activate**.
 
 ### Manual
 
-1. [Download](https://github.com/lubusIN/blablablocks-formats/releases) latest release from GitHub
-2. Visit `Plugins > Add New`
-3. Upload the `blablablocks-formats.zip` file
-4. Activate `BlaBlaBlocks Formats` from the plugins page
+1. Download the latest `blablablocks-formats.zip` from [GitHub Releases](https://github.com/lubusIN/blablablocks-formats/releases).
+2. Go to **Plugins → Add New → Upload Plugin** and upload the ZIP file.
+3. Click **Install Now**, then **Activate**.
 
 ## Usage
 
 ### Available Formats
 
--   **Marker**: Add a hand-drawn style highlight to text.
--   **InfoTip**: Add a tooltip to any inline text.
--   **Pulse**: Add an animated pulse dot effect to text.
--   **Gradient Text**: Apply linear or radial multi-stop color gradients with optional smooth animation to selected text.
--   **Typography**: Apply inline typography controls such as font family, font size, appearance, letter spacing, and letter case.
--   **Color Token**: Format color codes (hex, RGB, HSL, named colors) as live inline color tokens.
--   **Counter**: Animate numbers on scroll with customizable durations and styles.
--   **Text Animation**: Add animated text with typing, fly-in, and letter-fade effects.
--   **Clear formatting**: Remove applied inline formats from selected text with a single toolbar action.
+- **Marker**: Highlight or underline text with hand-drawn, animated styles.
+- **InfoTip**: Attach interactive tooltips to any inline text.
+- **Pulse**: Add an animated pulse dot indicator to text.
+- **Gradient Text**: Apply linear or radial multi-stop gradients with optional animation.
+- **Typography**: Customize inline font family, size, appearance, letter spacing, and case.
+- **Color Token**: Render color codes (hex, RGB, HSL, named colors) as live inline swatches.
+- **Counter**: Animate numbers on scroll with customizable durations and easing.
+- **Text Animation**: Animate inline text with typing, fly-in, and letter-fade effects.
+- **Badge**: Style inline text as customizable badges with variants, colors, radii, alignments, and sizes.
+- **Link Attributes**: Add custom HTML attributes to inline links from the link toolbar.
+- **Clear formatting**: Remove applied inline formats from selected text in one click.
 
 > [!NOTE]
-> Refer to the [documentation](https://github.com/lubusIN/blablablocks-formats/wiki) for detailed guidance on using formats.
+> Refer to the [documentation](https://github.com/lubusIN/blablablocks-formats/wiki) for detailed usage guides.
 
 ## Development
 
-### 1. Clone the repository
-
-Clone the repository to your local system:
-
 ```bash
 git clone git@github.com:lubusIN/blablablocks-formats.git
-```
-
-### 2. Go to the plugin folder
-
-```bash
 cd blablablocks-formats
-```
-
-### 3. Install dependencies
-
-```bash
 npm install
+
+npm run build   # Compile production assets
+npm run start   # Watch for changes
+npm run serve   # Launch WordPress Playground
 ```
 
-### 4. Build plugin
-
-Build or start the development environment:
-
-```bash
-npm run build       # Compile the source files
-# OR
-npm run start       # Watch for changes and auto-compile
-```
-
-### 5. Launch Playground
-
-```bash
-npm run serve
-```
+> [!NOTE]
+> Refer to `package.json` for additional scripts (linting, unit tests, E2E tests, PHPStan).
 
 ### Local Development with `@lubusin/tatva`
 
-When developing features or fixing issues in the underlying web components (`tatva`) concurrently with this plugin, use `npm link` to develop with your local checkout without modifying `package.json`:
+To develop against a local checkout of `@lubusin/tatva` without modifying `package.json`:
 
-1. Clone or checkout the `tatva` repository alongside this repository:
+1. Link your local `tatva` checkout:
    ```bash
-   git clone git@github.com:lubusIN/tatva.git
+   cd path/to/tatva && npm link
    ```
-2. Navigate to the `tatva` directory and register it:
-   ```bash
-   cd path/to/tatva
-   npm link
-   ```
-3. In this repository, link the local package:
+2. Link it in this repository and start developing:
    ```bash
    npm link @lubusin/tatva
+   npm run start   # or npm run build
    ```
-4. Compile or start development using your local changes:
+3. Unlink and restore the published package when done:
    ```bash
-   npm run start       # OR npm run build
+   npm unlink --no-save @lubusin/tatva && npm install
    ```
-5. When finished, unlink and restore the published npm package:
-   ```bash
-   npm unlink --no-save @lubusin/tatva
-   npm install
-   ```
-
-> [!NOTE]
-> Refer to `package.json` for additional available npm commands.
->
 
 ## Support
 
