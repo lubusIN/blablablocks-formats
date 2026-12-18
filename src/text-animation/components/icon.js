@@ -6,24 +6,25 @@
 function TextAnimationIcon() {
 	return (
 		<svg
-			width="24px"
-			height="24px"
+			width="24"
+			height="24"
 			viewBox="0 0 24 24"
+			fill="none"
 			xmlns="http://www.w3.org/2000/svg"
 		>
 			<path
-				d="M4 6V4h10v2M9 4v14m-2 0h4"
+				d="M4.5 6.5V5h9v1.5M9 5v14M7 19h4"
 				fill="none"
 				stroke="currentColor"
-				strokeWidth="2"
+				strokeWidth="1.5"
 				strokeLinecap="round"
 				strokeLinejoin="round"
 			/>
 			<path
-				d="M17 11.5l1.2-2.5 1.2 2.5 2.5 1.2-2.5 1.2-1.2 2.5-1.2-2.5-2.5-1.2 2.5-1.2z"
+				d="M17.5 11l1-2.25 1 2.25 2.25 1-2.25 1-1 2.25-1-2.25-2.25-1 2.25-1z"
 				fill="currentColor"
 			/>
-			<circle cx="20.5" cy="18.5" r="1.5" fill="currentColor" />
+			<circle cx="19.75" cy="18" r="1.25" fill="currentColor" />
 		</svg>
 	);
 }

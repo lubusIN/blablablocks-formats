@@ -1,7 +1,6 @@
 /**
  * WordPress dependencies
  */
-import { brush } from '@wordpress/icons';
 import { useState } from '@wordpress/element';
 import { RichTextToolbarButton } from '@wordpress/block-editor';
 import { applyFormat, getTextContent, slice } from '@wordpress/rich-text';
@@ -9,6 +8,7 @@ import { applyFormat, getTextContent, slice } from '@wordpress/rich-text';
 /**
  * Internal dependencies
  */
+import ColorTokenIcon from './icon';
 import InlineUI from './inline-ui';
 import { useAutoColorFormat } from './hooks';
 import { FORMAT_NAME, FORMAT_TITLE } from './index';
@@ -73,7 +73,7 @@ export function Edit( {
 	return (
 		<>
 			<RichTextToolbarButton
-				icon={ brush }
+				icon={ <ColorTokenIcon /> }
 				title={ FORMAT_TITLE }
 				onClick={ handleButtonClick }
 				isActive={ isActive }
