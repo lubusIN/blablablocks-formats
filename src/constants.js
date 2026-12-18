@@ -162,5 +162,23 @@ export const TEXT_ANIMATION_TYPES = [
 	{
 		id: 'fade',
 		label: __( 'Fade', 'blablablocks-formats' ),
+ * Position options for the pulse format.
+ */
+export const PULSE_POSITIONS = [
+	{
+		id: 'left',
+		label: __( 'Left', 'blablablocks-formats' ),
+	},
+	{
+		id: 'right',
+		label: __( 'Right', 'blablablocks-formats' ),
+	},
+	{
+		id: 'superscript',
+		label: __( 'Superscript', 'blablablocks-formats' ),
+	},
+	{
+		id: 'background',
+		label: __( 'Background', 'blablablocks-formats' ),
 	},
 ];

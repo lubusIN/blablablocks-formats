@@ -2,9 +2,9 @@
 Contributors:      lubus, ajitbohra, punitv342, nagpai
 Tags:              rich text format, gutenberg, highlight, tooltip, text effects
 Requires at least: 6.6
-Tested up to:      7.1
+Tested up to:      7.2
 Requires PHP:      7.4
-Stable tag:        1.2.0
+Stable tag:        1.3.0
 License:           MIT
 License URI:       https://www.gnu.org/licenses/MIT
 
@@ -19,7 +19,7 @@ With BlaBlaBlocks Formats, you can add animated markers, interactive tooltips, i
 
 ### Key Features
 
-* **Interactive text formats** - Add **InfoTips**, **markers**, **text animation**, **typography controls**, and **clear formatting** directly from the block toolbar.
+* **Interactive text formats** - Add **InfoTips**, **markers**, **pulse dots**, **typography controls**, and **clear formatting** directly from the block toolbar.
 * **Live customization** - Change color, animation, and behavior in real time.
 * **Lightweight & optimized** - Assets load only when formats are used.
 * **Native Gutenberg integration** - Seamlessly fits the WordPress Block Editor.
@@ -57,7 +57,10 @@ Underline or highlight text segments with customizable color and animation.
 #### 2. InfoTip
 Attach informative tooltips to any text selection perfect for definitions, links, or extra context.
 
-#### 3. Typography
+#### 3. Pulse
+Add an animated pulse dot effect to text with customizable position, color, size, gap, and animation speed.
+
+#### 4. Typography
 Apply inline typography styles such as font family, font size, appearance, letter spacing, and letter case.
 
 #### 4. Text Animation
@@ -70,6 +73,7 @@ Remove applied inline formatting from selected text with a single toolbar action
 
 * Marker color & animation style
 * Tooltip position, size, and behavior
+* Pulse position, color, size, gap, and duration
 * Typography presets and inline text styling
 * Backend-only or frontend-visible options
 * Per-format settings saved automatically
@@ -133,6 +137,12 @@ Yes, the formats are fully compatible with block themes and the Site Editor.
 Yes! BlaBlaBlocks Formats is MIT-licensed and open for contributions.
 
 == Changelog ==
+
+= 1.3.0 =
+* Add Gradient Text format with linear and radial gradient support.
+* Add Number Counter format with animations.
+* Add Color Token format with auto-formatting on paste and typing.
+* Support synced patterns in format checks and custom elements in KSES.
 
 = 1.2.0 =
 * Migrate web components and vendor dependencies to external @lubusin/tatva package.
