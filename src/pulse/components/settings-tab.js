@@ -107,7 +107,10 @@ function SettingsTab( {
 				<UnitControl
 					hideLabelFromVision
 					label={ __( 'Gap', 'blablablocks-formats' ) }
-					value={ activeAttributes.gap ?? '10px' }
+					value={
+						activeAttributes.gap ??
+						( isSuperscript ? '2px' : '10px' )
+					}
 					onChange={ handleGapChange }
 					__next40pxDefaultSize
 				/>
@@ -141,7 +144,7 @@ function SettingsTab( {
 							) }
 							value={
 								activeAttributes[ 'superscript-offset' ] ??
-								'-0.5em'
+								'-0.25em'
 							}
 							min={ -100 }
 							onChange={ handleOffsetChange }

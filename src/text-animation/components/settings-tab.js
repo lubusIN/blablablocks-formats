@@ -24,7 +24,9 @@ function SettingsTab( {
 	removeAttributes,
 } ) {
 	const isRepeat =
-		activeAttributes.repeat === 'true' || activeAttributes.repeat === '';
+		activeAttributes.repeat !== undefined &&
+		activeAttributes.repeat !== 'false' &&
+		activeAttributes.repeat !== '0';
 	const hasCustomSettings =
 		activeAttributes.speed !== undefined ||
 		activeAttributes.repeat !== undefined;

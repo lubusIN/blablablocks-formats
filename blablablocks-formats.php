@@ -319,6 +319,17 @@ function blablablocks_formats_allowed_html($allowed_tags, $context)
 		'style'     => true,
 	];
 
+	$allowed_tags['tatva-pulse'] = [
+		'position'           => true,
+		'color'              => true,
+		'size'               => true,
+		'gap'                => true,
+		'animation-duration' => true,
+		'superscript-offset' => true,
+		'class'              => true,
+		'style'              => true,
+	];
+
 	$allowed_tags['span'] = array_merge($allowed_tags['span'] ?? [], [
 		'data-animated'           => true,
 		'data-animation'          => true,

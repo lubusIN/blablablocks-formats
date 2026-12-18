@@ -185,6 +185,11 @@ class BlablablocksFormatsTest extends TestCase
 				],
 			]);
 
+		Functions\expect('parse_blocks')
+			->once()
+			->with($reusable_post->post_content)
+			->andReturn([]);
+
 		Functions\expect('get_post')
 			->with(99)
 			->andReturn(new \WP_Post($reusable_post));
@@ -208,6 +213,7 @@ class BlablablocksFormatsTest extends TestCase
 		$this->assertArrayHasKey('tatva-counter', $result);
 		$this->assertArrayHasKey('tatva-marker', $result);
 		$this->assertArrayHasKey('tatva-infotip', $result);
+		$this->assertArrayHasKey('tatva-pulse', $result);
 
 		$this->assertTrue($result['tatva-text-animation']['type']);
 		$this->assertTrue($result['tatva-text-animation']['words']);
@@ -217,6 +223,14 @@ class BlablablocksFormatsTest extends TestCase
 		$this->assertTrue($result['tatva-counter']['target']);
 		$this->assertTrue($result['tatva-marker']['type']);
 		$this->assertTrue($result['tatva-infotip']['placement']);
+		$this->assertTrue($result['tatva-pulse']['position']);
+		$this->assertTrue($result['tatva-pulse']['color']);
+		$this->assertTrue($result['tatva-pulse']['size']);
+		$this->assertTrue($result['tatva-pulse']['gap']);
+		$this->assertTrue($result['tatva-pulse']['animation-duration']);
+		$this->assertTrue($result['tatva-pulse']['superscript-offset']);
+		$this->assertTrue($result['tatva-pulse']['class']);
+		$this->assertTrue($result['tatva-pulse']['style']);
 		$this->assertTrue($result['span']['data-animated']);
 		$this->assertTrue($result['span']['data-animation']);
 		$this->assertTrue($result['span']['data-animation-duration']);

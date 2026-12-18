@@ -29,6 +29,28 @@ const getDisplayWords = ( val ) => {
 };
 
 /**
+ * Normalizes a words value (JSON array string or comma-separated string) into a trimmed array of non-empty words.
+ *
+ * @param {string|undefined} val - Attribute or input value.
+ * @return {string[]} Normalized list of words.
+ */
+const parseWords = ( val ) => {
+	if ( ! val ) {
+		return [];
+	}
+	try {
+		const parsed = JSON.parse( val );
+		if ( Array.isArray( parsed ) ) {
+			return parsed.map( ( s ) => String( s ).trim() ).filter( Boolean );
+		}
+	} catch ( e ) {}
+	return String( val )
+		.split( ',' )
+		.map( ( s ) => s.trim() )
+		.filter( Boolean );
+};
+
+/**
  * WordsTab component for managing text animation words/phrases.
  *
  * @param {Object}   props                  - The component properties.
@@ -44,18 +66,8 @@ function WordsTab( { activeAttributes, removeAttributes, updateAttributes } ) {
 
 	useEffect( () => {
 		const currentDisplay = getDisplayWords( activeAttributes.words );
-		const currentParsed = wordsInput
-			.split( ',' )
-			.map( ( s ) => s.trim() )
-			.filter( Boolean );
-		const attrParsed = ( () => {
-			try {
-				const p = JSON.parse( activeAttributes.words );
-				return Array.isArray( p ) ? p : [];
-			} catch ( e ) {
-				return [];
-			}
-		} )();
+		const currentParsed = parseWords( wordsInput );
+		const attrParsed = parseWords( activeAttributes.words );
 
 		if (
 			JSON.stringify( currentParsed ) !== JSON.stringify( attrParsed )
