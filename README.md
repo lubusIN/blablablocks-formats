@@ -32,17 +32,19 @@ A collection of rich text formats for the WordPress block editor.
 
 ### Available Formats
 
-- **Marker**: Highlight or underline text with hand-drawn, animated styles.
-- **InfoTip**: Attach interactive tooltips to any inline text.
-- **Pulse**: Add an animated pulse dot indicator to text.
-- **Gradient Text**: Apply linear or radial multi-stop gradients with optional animation.
-- **Typography**: Customize inline font family, size, appearance, letter spacing, and case.
-- **Color Token**: Render color codes (hex, RGB, HSL, named colors) as live inline swatches.
-- **Counter**: Animate numbers on scroll with customizable durations and easing.
-- **Text Animation**: Animate inline text with typing, fly-in, and letter-fade effects.
-- **Badge**: Style inline text as customizable badges with variants, colors, radii, alignments, and sizes.
-- **Link Attributes**: Add custom HTML attributes to inline links from the link toolbar.
-- **Clear formatting**: Remove applied inline formats from selected text in one click.
+| Format | Description |
+| :--- | :--- |
+| <img src=".github/assets/icons/marker.svg" width="16" height="16" alt="Marker"> **Marker** | Highlight or underline text with hand-drawn, animated styles. |
+| <img src=".github/assets/icons/infotip.svg" width="16" height="16" alt="InfoTip"> **InfoTip** | Attach interactive tooltips to any inline text. |
+| <img src=".github/assets/icons/pulse.svg" width="16" height="16" alt="Pulse"> **Pulse** | Add an animated pulse dot indicator to text. |
+| <img src=".github/assets/icons/gradient-text.svg" width="16" height="16" alt="Gradient Text"> **Gradient Text** | Apply linear or radial multi-stop gradients with optional animation. |
+| <img src=".github/assets/icons/typography.svg" width="16" height="16" alt="Typography"> **Typography** | Customize inline font family, size, appearance, letter spacing, and case. |
+| <img src=".github/assets/icons/color-token.svg" width="16" height="16" alt="Color Token"> **Color Token** | Render color codes (hex, RGB, HSL, named colors) as live inline swatches. |
+| <img src=".github/assets/icons/counter.svg" width="16" height="16" alt="Counter"> **Counter** | Animate numbers on scroll with customizable durations and easing. |
+| <img src=".github/assets/icons/text-animation.svg" width="16" height="16" alt="Text Animation"> **Text Animation** | Animate inline text with typing, fly-in, and letter-fade effects. |
+| <img src=".github/assets/icons/badge.svg" width="16" height="16" alt="Badge"> **Badge** | Style inline text as customizable badges with variants, colors, radii, alignments, and sizes. |
+| <img src=".github/assets/icons/link-attributes.svg" width="16" height="16" alt="Link Attributes"> **Link Attributes** | Add custom HTML attributes to inline links from the link toolbar. |
+| <img src=".github/assets/icons/clear-formats.svg" width="16" height="16" alt="Clear formatting"> **Clear formatting** | Remove applied inline formats from selected text in one click. |
 
 > [!NOTE]
 > Refer to the [documentation](https://github.com/lubusIN/blablablocks-formats/wiki) for detailed usage guides.

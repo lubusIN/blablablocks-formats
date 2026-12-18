@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<style>svg{color:#1f2328}@media(prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+	<defs>
+		<linearGradient id="bbb-gradient-text-icon" x1="0%" y1="0%" x2="100%" y2="0%">
+			<stop offset="0%" stop-color="currentColor" stop-opacity="1" />
+			<stop offset="100%" stop-color="currentColor" stop-opacity="0.25" />
+		</linearGradient>
+	</defs>
+	<path d="M12 4.75L6.5 16.5M12 4.75L17.5 16.5M8.5 12.5h7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+	<rect x="4.5" y="18.25" width="15" height="2" rx="1" fill="url(#bbb-gradient-text-icon)" />
+</svg>
