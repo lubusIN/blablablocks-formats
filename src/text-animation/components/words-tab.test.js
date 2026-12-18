@@ -109,6 +109,21 @@ describe( 'WordsTab', () => {
 		} );
 	} );
 
+	it( 'preserves JSON array representation when joined display would not round-trip (e.g. literal brackets)', () => {
+		renderComponent( { words: '["[1]"]' } );
+
+		const textarea = container.querySelector( 'textarea' );
+		expect( textarea.value ).toBe( '["[1]"]' );
+
+		act( () => {
+			setNativeTextareaValue( textarea, '["[1]","[2]"]' );
+		} );
+
+		expect( updateAttributes ).toHaveBeenCalledWith( {
+			words: '["[1]","[2]"]',
+		} );
+	} );
+
 	it( 'syncs display value when activeAttributes.words changes externally to entries with commas', () => {
 		renderComponent( { words: '["Design","Build"]' } );
 		const textarea = container.querySelector( 'textarea' );

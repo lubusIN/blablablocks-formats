@@ -10,29 +10,6 @@ import {
 } from '@wordpress/components';
 
 /**
- * Converts a words attribute value (JSON string or comma-separated) into display text.
- * Preserves JSON array notation when any entry contains a comma so commas are not ambiguous.
- *
- * @param {string|undefined} val - Attribute value.
- * @return {string} Friendly display value.
- */
-const getDisplayWords = ( val ) => {
-	if ( ! val ) {
-		return '';
-	}
-	try {
-		const parsed = JSON.parse( val );
-		if ( Array.isArray( parsed ) ) {
-			const hasComma = parsed.some( ( item ) =>
-				String( item ).includes( ',' )
-			);
-			return hasComma ? val : parsed.join( ', ' );
-		}
-	} catch ( e ) {}
-	return val;
-};
-
-/**
  * Normalizes a words value (JSON array string or comma-separated string) into a trimmed array of non-empty words.
  *
  * @param {string|undefined} val - Attribute or input value.
@@ -52,6 +29,37 @@ const parseWords = ( val ) => {
 		.split( ',' )
 		.map( ( s ) => s.trim() )
 		.filter( Boolean );
+};
+
+/**
+ * Converts a words attribute value (JSON string or comma-separated) into display text.
+ * Preserves JSON array notation whenever comma-joined display would not round-trip
+ * to the original entries (e.g. entries with embedded commas or literal brackets).
+ *
+ * @param {string|undefined} val - Attribute value.
+ * @return {string} Friendly display value.
+ */
+const getDisplayWords = ( val ) => {
+	if ( ! val ) {
+		return '';
+	}
+	try {
+		const parsed = JSON.parse( val );
+		if ( Array.isArray( parsed ) ) {
+			const joined = parsed.join( ', ' );
+			const normalized = parsed
+				.map( ( s ) => String( s ).trim() )
+				.filter( Boolean );
+			if (
+				JSON.stringify( parseWords( joined ) ) ===
+				JSON.stringify( normalized )
+			) {
+				return joined;
+			}
+			return val;
+		}
+	} catch ( e ) {}
+	return val;
 };
 
 /**
