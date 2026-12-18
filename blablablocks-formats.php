@@ -38,6 +38,8 @@ function blablablocks_formats_register_assets()
 	$infotip_file  = plugin_dir_path(__FILE__) . 'build/infotip.asset.php';
 	$infotip_asset = file_exists($infotip_file) ? include $infotip_file : ['dependencies' => [], 'version' => $version];
 
+	$pulse_file    = plugin_dir_path(__FILE__) . 'build/pulse.asset.php';
+	$pulse_asset   = file_exists($pulse_file) ? include $pulse_file : ['dependencies' => [], 'version' => $version];
 	$counter_file  = plugin_dir_path(__FILE__) . 'build/counter.asset.php';
 	$counter_asset = file_exists($counter_file) ? include $counter_file : ['dependencies' => [], 'version' => $version];
 
@@ -59,6 +61,12 @@ function blablablocks_formats_register_assets()
 		true
 	);
 
+	// Register pulse format web component script
+	wp_register_script(
+		'blablablocks-pulse-format-asset',
+		plugins_url('build/pulse.js', __FILE__),
+		$pulse_asset['dependencies'],
+		$pulse_asset['version'],
 	// Register counter format web component script
 	wp_register_script(
 		'blablablocks-counter-format-asset',
@@ -178,12 +186,20 @@ function blablablocks_formats_enqueue_assets()
 	if (is_admin()) {
 		wp_enqueue_script('blablablocks-marker-format-asset');
 		wp_enqueue_script('blablablocks-infotip-format-asset');
+		wp_enqueue_script('blablablocks-pulse-format-asset');
 		wp_enqueue_script('blablablocks-counter-format-asset');
 		wp_enqueue_script('blablablocks-formats');
 		wp_enqueue_style('blablablocks-formats-editor');
 		wp_enqueue_style('blablablocks-formats-styles');
 	}
 
+	$needs_marker     = blablablocks_has_format('has-marker-format');
+	$needs_infotip    = blablablocks_has_format('has-infotip-format');
+	$needs_typography = blablablocks_has_format('has-typography-format');
+	$needs_pulse      = blablablocks_has_format('has-pulse-format');
+
+	// If no format is present, do nothing.
+	if (! $needs_marker && ! $needs_infotip && ! $needs_typography && ! $needs_pulse) {
 	$needs_marker        = blablablocks_has_format('has-marker-format');
 	$needs_infotip       = blablablocks_has_format('has-infotip-format');
 	$needs_typography    = blablablocks_has_format('has-typography-format');
@@ -207,6 +223,8 @@ function blablablocks_formats_enqueue_assets()
 		wp_enqueue_script('blablablocks-infotip-format-asset');
 	}
 
+	if ($needs_pulse) {
+		wp_enqueue_script('blablablocks-pulse-format-asset');
 	if ($needs_counter) {
 		wp_enqueue_script('blablablocks-counter-format-asset');
 	}
