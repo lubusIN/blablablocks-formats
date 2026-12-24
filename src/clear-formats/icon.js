@@ -7,11 +7,12 @@ export const clearFormatsIcon = (
 		xmlns="http://www.w3.org/2000/svg"
 	>
 		<path
+			fill="none"
 			stroke="currentColor"
 			strokeLinecap="round"
 			strokeLinejoin="round"
-			strokeWidth="2"
-			d="M7 6.2V5h12v1.2M7 19h6m.2-14-1.677 6.523M9.6 19l1.029-4M5 5l6.523 6.523M19 19l-7.477-7.477"
+			strokeWidth="1.5"
+			d="M7 6.5V5h12v1.5M7 19h5.5M13 5l-1.5 6M10.5 15l-1 4M5 5l14 14"
 		/>
 	</svg>
 );

@@ -146,3 +146,43 @@ export const MARKER_PRESETS = [
 		label: __( 'Strike', 'blablablocks-formats' ),
 	},
 ];
+
+/**
+ * Text animation types for the text animation format.
+ */
+export const TEXT_ANIMATION_TYPES = [
+	{
+		id: 'typing',
+		label: __( 'Typing', 'blablablocks-formats' ),
+	},
+	{
+		id: 'flyin',
+		label: __( 'Fly In', 'blablablocks-formats' ),
+	},
+	{
+		id: 'fade',
+		label: __( 'Fade', 'blablablocks-formats' ),
+	},
+];
+
+/**
+ * Position options for the pulse format.
+ */
+export const PULSE_POSITIONS = [
+	{
+		id: 'left',
+		label: __( 'Left', 'blablablocks-formats' ),
+	},
+	{
+		id: 'right',
+		label: __( 'Right', 'blablablocks-formats' ),
+	},
+	{
+		id: 'superscript',
+		label: __( 'Superscript', 'blablablocks-formats' ),
+	},
+	{
+		id: 'background',
+		label: __( 'Background', 'blablablocks-formats' ),
+	},
+];
